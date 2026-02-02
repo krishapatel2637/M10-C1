@@ -1,0 +1,15 @@
+file = open("KP.txt",'r')
+print("File is in read mode")
+print(file.read())
+file.close()
+
+file1 = open("KP.txt",'w')
+print("File is in write mode")
+print(file1.write('Hi! I am Krisha'))
+file1.close()
+
+file2 = open("K.txt",'a')
+file2.write("\n")
+print("File is in append mode")
+print(file2.write('How are you???'))
+file2.close()
